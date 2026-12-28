@@ -1,7 +1,10 @@
-# Lägger ut spelet på GitHub Pages. Startas för hand: Actions > "Publicera spelet" > Run workflow.
+# Lägger ut spelet på GitHub Pages vid push till main, eller för hand: Actions > "Publicera spelet" > Run workflow.
 # Kräver Settings > Pages > Source: GitHub Actions.
 name: Publicera spelet
-on: workflow_dispatch
+on:
+  push:
+    branches: [main]
+  workflow_dispatch
 permissions:
   contents: read
   pages: write

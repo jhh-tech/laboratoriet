@@ -29,7 +29,7 @@ python tests/test_game.py
 
 ## Publicera
 
-- **GitHub Pages:** flytta `docs/github-pages.yml` till `.github/workflows/pages.yml` och pusha. Välj *GitHub Actions* under Settings > Pages och kör sedan workflowen *Publicera spelet*. Sidan går att installera som app (PWA).
+- **GitHub Pages:** workflowen i `.github/workflows/pages.yml` publicerar spelet vid varje push till `main` (eller för hand under Actions > *Publicera spelet*). Kräver Settings > Pages > Source: *GitHub Actions*. Sidan går att installera som app (PWA).
 - **En enda fil:** `node tools/build-single.mjs` skapar `dist/laboratoriet.html`.
 
 ## Gamla versioner
