@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Laboratoriet</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#050707"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Laboratoriet">
+<meta name="claude:search" content="Laboratoriet är ett skräckspel i 3D i förstapersonsperspektiv. Spelaren letar efter en nyckel i ett mörkt, övergivet laboratorium och flyr till utgången undan tre monster, på dator eller mobil. Labyrint, ficklampa, sövpistol och fyra svårighetsgrader.">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Barlow+Condensed:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<canvas id="game"></canvas>
+<div id="hud" class="ui"><span id="hA"><svg viewBox="0 0 24 24"><path d="M3 21l5-5M7 13l4 4 7-7-4-4zM14 6l4 4M16 8l4-4M18 2l4 4M10 12l2 2"/></svg><b id="nA">0</b></span><span id="hK"><svg viewBox="0 0 24 24"><circle cx="7.5" cy="12" r="4.5"/><path d="M12 12h10v4M18 12v3"/></svg></span><span id="hB" style="display:none"><svg viewBox="0 0 24 24"><path d="M13 2L5 14h6l-1 8 9-13h-6z"/></svg><b id="nB"></b></span></div>
+<div id="note" class="ui"></div><canvas id="map" width="104" height="104"></canvas>
+<button id="fire" class="ui">Söv</button>
+<button id="mute" class="ui" aria-label="Ljud av eller på"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="w" d="M16.500 9a4 4 0 010 6M19 6.500a8 8 0 010 11"/><path class="x" d="M17 9.500l5 5M22 9.500l-5 5"/></svg></button>
+<div id="pad" class="ui"><i></i><button data-k="KeyW" aria-label="Framåt">▲</button><i></i><button data-k="KeyA" aria-label="Vänster">⇐</button><button data-k="KeyS" aria-label="Bakåt">▼</button><button data-k="KeyD" aria-label="Höger">⇒</button></div>
+<div id="turn" class="ui"><button data-k="KeyQ" aria-label="Vrid vänster">◀</button><button data-k="KeyE" aria-label="Vrid höger">▶</button></div>
+<div id="overlay"><h1 id="title">Laboratoriet</h1>
+<p id="msg">Hitta nyckeln och ta dig ut. Sövpistoler och fartdrycker ligger utspridda. Jätteögat är blint, men det hör dig när du går.</p>
+<div id="lv"><button data-l="0">Lätt</button><button data-l="1">Medel</button><button data-l="2">Svår</button><button data-l="3">Mega svår</button></div>
+<p class="s t">Knapparna går och vrider. Svep på skärmen för att se dig om.</p><p class="s d">WASD eller pilar går, Q/E eller musdrag vrider, dubbelklick låser musen, mellanslag söver.</p>
+<button id="inst" hidden>Installera spelet</button><p class="s" id="ios" hidden>Installera: tryck på Dela och välj "Lägg till på hemskärmen".</p>
+<p class="s">Varning: spelet har blinkande ljus.</p></div>
+<div id="error-banner"></div>
+<!-- Ordningen spelar roll: filerna delar globala namn. -->
+<script src="js/world.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+<script src="js/input.js"></script>
+<script src="js/gfx/core.js"></script>
+<script src="js/gfx/shaders.js"></script>
+<script src="js/gfx/textures.js"></script>
+<script src="js/gfx/mesh.js"></script>
+<script src="js/gfx/level.js"></script>
+<script src="js/gfx/monsters.js"></script>
+<script src="js/gfx/items.js"></script>
+<script src="js/gfx/render.js"></script>
+<script src="js/main.js"></script>
+<script src="js/pwa.js"></script>
+</body></html>
