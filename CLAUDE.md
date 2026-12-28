@@ -44,5 +44,4 @@ Kartans x/y blir x/z i 3D, y är uppåt. En ruta är 1 enhet. Koden är tätt sk
 - Inte testat på en riktig telefon: prestanda, touchstyrning och installation som app.
 - Ljudet är aldrig kontrollyssnat: volymen på musik, monster och nyckelns klirr kan behöva justeras.
 - Svårighetsgraden kan behöva justeras, eftersom monstren numera hittar fram genom hela labbet. Farten styrs av LEVELS i js/world.js och speedMul per monster.
-- GitHub Pages-flödet är inte testkört.
 - Den publika Claude-länken uppdateras inte från repot.
